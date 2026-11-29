@@ -32,7 +32,7 @@ The `xGEMS`is a modern interface (`ChemicalEngine`) accessible from C/C++ amd Py
 
 ### GEMS3K Interface (C++)
 
-GEMS3K (formerly GEMIPM2K) is a standalone C/C++ code implementing the efficient numerical kernel [IPM-3](#gems-standalone-gems3k "more information in doc/html/theory_gem.html help file") of the GEM-Selektor v.3 package. It enables geochemical thermodynamic modeling of local/partial equilibria in complex heterogeneous multicomponent-multiphase systems. The code includes the TSolMod library, which provides built-in phase models of non-ideal mixing for a broad range of geochemical applications ([more...](solutionmodels)). GEMS3K employs fast and efficient linear algebra solvers from the [JAMA C++ TNT package](http://math.nist.gov/tnt/download.html) (NIST).
+GEMS3K (formerly GEMIPM2K) is a standalone C/C++ code implementing the efficient numerical kernel [IPM-3](documentation/index.md#gems3k-interface "more information in doc/html/theory_gem.html help file") of the GEM-Selektor v.3 package. It enables geochemical thermodynamic modeling of local/partial equilibria in complex heterogeneous multicomponent-multiphase systems. The code includes the TSolMod library, which provides built-in phase models of non-ideal mixing for a broad range of geochemical applications ([more...](solutionmodels)). GEMS3K employs fast and efficient linear algebra solvers from the [JAMA C++ TNT package](http://math.nist.gov/tnt/download.html) (NIST).
 
 Since version 5, GEMS3K also includes the [Optima](https://github.com/gemshub/optima) solver. Optima is more reliable for solid solutions, melts, miscibility gaps and phase diagrams. The GEMS3K IPM solver stays the default and is the fastest on most systems. You select the solver mode for each calculation. The [options guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md) explains the modes and the settings.
 
@@ -87,7 +87,7 @@ The development of GEMS3K stems from advancements in convex programming Gibbs en
 ## Licensing
 
 The GEMS Sandalone package is open-source, distributed under the [Lesser GPL v.3 license](http://www.gnu.org/copyleft/lesser.html).
-It is available free of charge for developers affiliated with non-profit educational and research institutions for educational and research purposes only, subject to the [Terms and Conditions of Use](../citingterms) of GEM Software.
+It is available free of charge for developers affiliated with non-profit educational and research institutions for educational and research purposes only, subject to the [Terms and Conditions of Use](../../citingterms.md) of GEM Software.
 
 
 

@@ -80,4 +80,4 @@ The **current version** of TSolMod includes a comprehensive selection of fluid, 
 
 _(The library is continuously evolving and expanding.)_
 
-For a **detailed description** of calculations performed in most **TSolMod library models**, refer to the [Activity-Coeffs.pdf](../gemselektor/documentation/doc/Activity-Coeffs.pdf) file from the GEM-Selektor documentation.
+For a **detailed description** of calculations performed in most **TSolMod library models**, refer to the [Activity-Coeffs.pdf](../gemselektor/documentation/doc/pdf/Activity-Coeffs.pdf) file from the GEM-Selektor documentation.

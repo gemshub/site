@@ -1,5 +1,5 @@
 # <img style="float: center; height: 6%; width: 6%;" src="../../../../img/gems2.png"> GEM-Selektor: Download
-Please, download and read the [Installation instructions (pdf)](HowToInstallGEM-Selektor.pdf). Some useful hints may also be provided in the [Technical Info](#technical-information).  
+Please, download and read the [Installation instructions (pdf)](installpack/HowToInstallGEM-Selektor.pdf). Some useful hints may also be provided in the [Technical Info](#technical-information).  
 
 Please, use an appropriate direct link below to download the actual revision of the package (save the file to disk):
 
@@ -80,14 +80,14 @@ Please, do not forget to let us know about the issues encountered during the ins
     !!! warning "Windows Installation Issue (v3.9.6)"  
         Some users reported that GEM-Selektor v3.9.6 for Windows-x64 fails to start when installed in a user directory for the first time. As of June 26, 2023, a hot-fixed installer has replaced the previous version to resolve this issue.  
 
-        - Users who prefer not to reinstall can follow the workaround detailed in section 1.1A of the **[Installation Instructions (PDF)](HowToInstallGEM-Selektor.pdf)**.  
+        - Users who prefer not to reinstall can follow the workaround detailed in section 1.1A of the **[Installation Instructions (PDF)](installpack/HowToInstallGEM-Selektor.pdf)**.  
 
         This issue also affected macOS and Linux variants, and hot-fixed installers are now available for all platforms.  
 
     !!! note "Windows Unknown Program"  
         Because the installer package is not officially registered with Microsoft, a warning popup will appear when starting the installer: `Windows Protected Your PC`. To proceed with the installation, click **More Info**, then select **Run Anyway**.  
 
-        ![Windows run anyway](selektor_run_anyway.png "Unknown Publisher message in Windows"){ width="400" align=left }  
+        ![Windows run anyway](installpack/selektor_run_anyway.png "Unknown Publisher message in Windows"){ width="400" align=left }  
 
     !!! note "Windows Security Warnings"  
         When launching the installer on Windows 10/11, you may encounter warnings from **Windows Defender** due to Microsoft’s increasing security restrictions.  
@@ -109,7 +109,7 @@ Please, do not forget to let us know about the issues encountered during the ins
 
         After completing these steps, try launching GEMS again.  
 
-        ![VC Windows](gems_win_vc_redist.png "Install Visual C runtime files"){ width="600" align=left }  
+        ![VC Windows](installpack/gems_win_vc_redist.png "Install Visual C runtime files"){ width="600" align=left }  
 
 === "Mac OS X"  
     GEM-Selektor is built using Qt5.x, requiring the `clang` compiler and linker provided by Xcode. The software is distributed as a disk image:
@@ -152,7 +152,7 @@ Please, do not forget to let us know about the issues encountered during the ins
         2. If macOS blocks the installation because it's not from the App Store:  
         - **Control + Right-click** the app icon and select **Open**.  
         - If prompted again, repeat **Right-click → Open** to bypass security settings (only needed once).  
-        3. Follow the **[Installation Instructions (PDF)](/docs/HowToInstallGEM-Selektor.pdf)** for further guidance.  
+        3. Follow the **[Installation Instructions (PDF)](installpack/HowToInstallGEM-Selektor.pdf)** for further guidance.  
 
         After installation, launch `gems3.app` from Finder or the Dock as usual.  
 

@@ -1,5 +1,7 @@
 # <img style="float: center; height: 6%; width: 6%;" src="../img/gems2.png"> 🌍 GEMS: Community 
 
+<span id="report-issuesdiscussion"></span>
+
 <div class="grid cards" markdown>
 
 -   [:octicons-discussion-closed-24:{ .lg .middle } __Ask questions__](https://github.com/orgs/gemshub/discussions)

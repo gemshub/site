@@ -97,4 +97,4 @@ The early prototype **GEMSFIT** was developed from 2010 to mid-2012 by:
 ## Licensing
 
 The GEMSFITS code package is open-source, distributed under the [Lesser GPL v.3 license](http://www.gnu.org/copyleft/lesser.html).
-It is available free of charge for developers affiliated with non-profit educational and research institutions for educational and research purposes only, subject to the [Terms and Conditions of Use](../citingterms) of GEM Software.
+It is available free of charge for developers affiliated with non-profit educational and research institutions for educational and research purposes only, subject to the [Terms and Conditions of Use](../../citingterms.md) of GEM Software.
