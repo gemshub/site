@@ -10,7 +10,9 @@
 - [x] Simple cases of reactive transport (water-rock interaction, 1-D columns) can be simulated in GEM2MT module.
 - [x] Built-in default chemical thermodynamic database is provided; third-party databases are also available.
 - [x] Thermodynamic data is automatically corrected for temperature and pressure of interest.
-- [x] Qt5- based Graphical User Interface with plotting of results and a context-sensitive run-time help system.
+- [x] Two equilibrium solvers, selectable for each calculation: the GEMS3K IPM solver and the Optima solver (from v3.13.1).
+- [x] Target pH and Eh: the solver adds the needed acid, base or electrons (Optima modes, from v3.13.1).
+- [x] Qt- based Graphical User Interface with plotting of results and a context-sensitive run-time help system.
 - [x] Installers available for all major PC platforms.
 
 To use any GEMS codes, start by creating a modeling project (chemical system) in GEM-Selektor. The complexity of chemical system setup is limited mainly by the availability of thermodynamic data for species and phases.

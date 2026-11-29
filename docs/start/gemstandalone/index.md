@@ -7,6 +7,8 @@
 - [x] Equilibrium solver capable of modeling complex (geo)chemical systems with many non-ideal solutions.
 - [x] Supports variable temperature and pressure with substantial improvements in Gibbs Energy Minimization algorithms.
 - [x] Fast, accurate, and ensures excellent mass balance precision.
+- [x] Two equilibrium solvers (from GEMS3K v5): the GEMS3K IPM solver and the Optima solver, with cold start, warm start and combined modes.
+- [x] Target pH and Eh in the Optima modes; failed calculations are tried again in steps before they are reported.
 - [x] Written in C/C++, open-source, and fully parallelizable on HPC architectures.
 - [x] Python interface available via `xGEMS` (installable from `conda-forge`).
 - [x] Serves as the numerical kernel of the GEM-Selektor geochemical modeling package.
@@ -31,6 +33,8 @@ The `xGEMS`is a modern interface (`ChemicalEngine`) accessible from C/C++ amd Py
 ### GEMS3K Interface (C++)
 
 GEMS3K (formerly GEMIPM2K) is a standalone C/C++ code implementing the efficient numerical kernel [IPM-3](#gems-standalone-gems3k "more information in doc/html/theory_gem.html help file") of the GEM-Selektor v.3 package. It enables geochemical thermodynamic modeling of local/partial equilibria in complex heterogeneous multicomponent-multiphase systems. The code includes the TSolMod library, which provides built-in phase models of non-ideal mixing for a broad range of geochemical applications ([more...](solutionmodels)). GEMS3K employs fast and efficient linear algebra solvers from the [JAMA C++ TNT package](http://math.nist.gov/tnt/download.html) (NIST).
+
+Since version 5, GEMS3K also includes the [Optima](https://github.com/gemshub/optima) solver. Optima is more reliable for solid solutions, melts, miscibility gaps and phase diagrams. The GEMS3K IPM solver stays the default and is the fastest on most systems. You select the solver mode for each calculation. The [options guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md) explains the modes and the settings.
 
 GEMS3K is released under the [Lesser GPL](http://www.gnu.org/licenses/lgpl.html) v.3 license, promoting broad applications in hydro(thermal)- and waste geochemistry research. The code is provided for implementation of various reactive-mass-transport and other coupled codes, where massive, chemically plausible computations of local/partial equilibrium states are necessary, including HPC codes.  
 

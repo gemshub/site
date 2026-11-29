@@ -369,6 +369,11 @@ The source code can be downloaded from the official [Git repository](https://git
 
 Installing xGEMS via Conda
 
+!!! note "Python version"
+
+    xGEMS 2.2 needs Python 3.11 or later. An environment with Python 3.10 installs an older xGEMS.
+
+
 To install xGEMS on Windows, MacOS, and Linux, use:
 
 ```bash
@@ -403,6 +408,8 @@ The easiest way to install the **GEMS3K C++ library** on **Windows, MacOS, and L
 ```bash
 conda install conda-forge::gems3k
 ```
+
+The conda package of GEMS3K (from v5) has the Optima solver built in. For a build from source, build the modified Optima from the [gemshub fork](https://github.com/gemshub/optima) (branch `optima_develop`) first.
 
 >Latest version
 

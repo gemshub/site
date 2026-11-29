@@ -28,9 +28,32 @@ For more details, consult the [code repository](https://github.com/gemshub/xgems
 
 [Examples](examples#xgems)
 
+### Solver modes
+
+From GEMS3K v5 and xGEMS v2.2, you select the solver for each calculation:
+
+| Mode | Solver | Start |
+|---|---|---|
+| AIA / SIA | GEMS3K IPM solver | cold / warm |
+| AOP / SOP | Optima solver | cold / warm |
+| HOP / SHP | GEMS3K IPM solver, then Optima refines and checks the result | cold / warm |
+
+- The default is AIA. GEM-Selektor starts each session in SIA. On a single calculation, AIA and SIA give the same result.
+- A warm start uses the previous result and costs much less in sequences of small changes.
+- Use AOP or SOP for solid solutions, melts and calculations that cross phase boundaries.
+- In the Optima modes, you can set a target pH or Eh.
+
+In xGEMS, use `setSolverMode("aop")`, `setpHTarget()` and `setEhTarget()`. In GEMS3K, set `NodeStatusCH` before `GEM_run()`.
+
+[:octicons-arrow-right-24: xGEMS solver guide](https://xgems.readthedocs.io/en/latest/solver_guide.html)
+
+[:octicons-arrow-right-24: GEMS3K options guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md)
+
 ## GEMS3K Interface
 
 The documentation of standalone GEMS3K code consists of HTML files located in the "Docs/html/" folder in the [GEMS3K subversion repository](https://github.com/gemshub/GEMS3K/tree/master/Docs/html).  
+
+The solver modes, the settings and the steps of each mode are explained in the guides in the [Docs folder](https://github.com/gemshub/GEMS3K/tree/master/Docs): [options guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md), [advanced usage](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-ADVANCED-USAGE.md), [solver paths](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-PATH-GRAPH.md).
 
 [:octicons-arrow-right-24: Examples GEMS3K](examples#gems3k) 
 
