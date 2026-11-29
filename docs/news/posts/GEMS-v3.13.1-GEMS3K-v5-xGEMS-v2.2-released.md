@@ -1,6 +1,6 @@
 ---
 date: 2026-11-29
-draft: true
+draft: false
 authors: [dmiron]
 description: >
   GEM-Selektor v3.13.1, GEMS3K v5.2.3 and xGEMS v2.2.2 released, with a second equilibrium solver (Optima) and pH/Eh targets
