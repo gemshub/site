@@ -18,7 +18,7 @@
       
       
       <link rel="icon" href="../../../img/gems1.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -1986,6 +1986,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="xGEMS Interface">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#solver-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Solver modes
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -2173,8 +2190,46 @@
 <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> is built on top of <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> and offers a modern C++/Python interface <a href="https://xgems.readthedocs.io/en/latest/"><code>ChemicalEngine</code></a> with functions to control the input and output of chemical data for each engine instance.</p>
 </div>
 <p><a href="examples#xgems">Examples</a></p>
+<h3 id="solver-modes">Solver modes</h3>
+<p>From <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5 and <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.2, you select the solver for each calculation:</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Solver</th>
+<th>Start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AIA / SIA</td>
+<td><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver</td>
+<td>cold / warm</td>
+</tr>
+<tr>
+<td>AOP / SOP</td>
+<td>Optima solver</td>
+<td>cold / warm</td>
+</tr>
+<tr>
+<td>HOP / SHP</td>
+<td><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver, then Optima refines and checks the result</td>
+<td>cold / warm</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The default is AIA. <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> starts each session in SIA. On a single calculation, AIA and SIA give the same result.</li>
+<li>A warm start uses the previous result and costs much less in sequences of small changes.</li>
+<li>Use AOP or SOP for solid solutions, melts and calculations that cross phase boundaries.</li>
+<li>In the Optima modes, you can set a target pH or Eh.</li>
+</ul>
+<p>In <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr>, use <code>setSolverMode("aop")</code>, <code>setpHTarget()</code> and <code>setEhTarget()</code>. In <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr>, set <code>NodeStatusCH</code> before <code>GEM_run()</code>.</p>
+<p><a href="https://xgems.readthedocs.io/en/latest/solver_guide.html"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> solver guide</a></p>
+<p><a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> options guide</a></p>
 <h2 id="gems3k-interface"><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> Interface</h2>
 <p>The documentation of standalone <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> code consists of HTML files located in the "Docs/html/" folder in the <a href="https://github.com/gemshub/GEMS3K/tree/master/Docs/html"><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> subversion repository</a>.  </p>
+<p>The solver modes, the settings and the steps of each mode are explained in the guides in the <a href="https://github.com/gemshub/GEMS3K/tree/master/Docs">Docs folder</a>: <a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md">options guide</a>, <a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-ADVANCED-USAGE.md">advanced usage</a>, <a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-PATH-GRAPH.md">solver paths</a>.</p>
 <p><a href="examples#gems3k"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> Examples <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr></a> </p>
 <h3 id="c-coupling-codes-with-gems3k-at-the-tnode-level">C++ Coupling Codes with <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> at the <abbr title="A class that provides access methods to chemical data">TNode</abbr> Level</h3>
 <p><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> supports coupling with mass transport codes at the <strong><abbr title="A class that provides access methods to chemical data">TNode</abbr> level</strong>, allowing efficient chemical equilibrium calculations for multiple nodes. The implementation examples <code>node-gem</code> and <code>gemcalc</code> are available in the <a href="https://github.com/gemshub/GEMS3K/tree/master"><strong><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> source code repository</strong></a>. </p>
@@ -2251,7 +2306,7 @@ think about jupyter examples with mybinder -->
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="July 27, 2026 09:09:21 UTC">July 27, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 29, 2026 15:26:45 UTC">November 29, 2026</span>
   </span>
 
     
@@ -2322,7 +2377,7 @@ think about jupyter examples with mybinder -->
       <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.indexes", "navigation.tabs", "navigation.path", "navigation.tracking", "navigation.tabs.sticky", "navigation.top", "content.code.copy", "content.tooltips", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../js/verifycheckbox.js"></script>
       

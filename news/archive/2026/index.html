@@ -18,7 +18,7 @@
       
       
       <link rel="icon" href="../../../img/gems1.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -2009,6 +2009,70 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2026-11-29 00:00:00+00:00">November 29, 2026</time></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              2 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="gems-v3131-gems3k-v5-xgems-v22-released"><a class="toclink" href="../../2026/11/29/gems-v3131-gems3k-v5-xgems-v22-released/">GEMS v3.13.1 <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5 <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.2 released</a></h2>
+<p>New versions of <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> (v3.13.1) and of <abbr title="standalone code for solving chemical equilibrium problems">GEM-Standalone</abbr> (<abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5.2.3, <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.2.2) are released.</p>
+<p><a href="../../../start/gemselektor/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr></a> &nbsp; <a href="../../../start/gemstandalone/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> and <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr></a></p>
+<p><strong>A second equilibrium solver.</strong> <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> can now calculate equilibrium with the Optima solver, next to the <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver.
+ Optima is more reliable for solid solutions, melts, miscibility gaps and phase diagrams. The <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver stays the default and is the fastest on most systems.
+ You select the solver mode for each calculation:</p>
+<ul>
+<li>AIA and SIA: <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver, cold start and warm start (as before).</li>
+<li>AOP and SOP: Optima solver, cold start and warm start.</li>
+<li>HOP and SHP: <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver first, then Optima refines and checks the result.</li>
+</ul>
+<p><strong>pH and Eh targets.</strong> In the Optima modes, you can set a target pH, a target Eh, or both. The solver adds the needed acid, base or electrons and reports the amount.</p>
+<p><strong>Fewer failed calculations.</strong> A failed calculation is tried again in steps (a changed start, a cold start, an Optima finish) before it is reported.
+ The <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver keeps the mass balance in each step and needs fewer iterations on many systems.</p>
+<p><strong><abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> v3.13.1</strong></p>
+<ul>
+<li>New menu <strong>Calculate &gt; Solver mode</strong>. Each session starts in SIA, as before.</li>
+<li>New entry <strong>Targets</strong> in the recipe of a system, for the pH and Eh targets.</li>
+<li>The <strong>Controls</strong> page of a project shows the IPM and the Optima solver settings.</li>
+<li>New projects start with the <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> default settings. Existing projects keep their own settings.</li>
+<li>A project saved by v3.13.1 opens and calculates in v3.12.</li>
+</ul>
+<p><strong><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5.2.3</strong> opens the files of <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> 4.x, and <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> 4.x opens the files of 5.x. The conda package has Optima built in.
+ The <a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md">options guide</a> explains the modes, which mode to use and the settings.</p>
+<p><strong><abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.2.2</strong> gives access to all new features from Python and C++: <code>setSolverMode()</code>, <code>setpHTarget()</code>, <code>setEhTarget()</code>, and new result checks
+ (<code>present_phases_rel()</code>, <code>traceRegimes()</code>). The default mode stays <code>"aia"</code>. <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> 2.2.2 needs Python 3.11 or later.
+ The <a href="https://xgems.readthedocs.io/en/latest/solver_guide.html">solver guide</a> lists the modes and their return codes.</p>
+<p>Release notes: <a href="https://github.com/gemshub/GEMSGUI/releases/tag/v3.13.1"><abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr></a>, <a href="https://github.com/gemshub/GEMS3K/releases/tag/v5.2.3"><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr></a>, <a href="https://github.com/gemshub/xgems/releases/tag/v2.2.2"><abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr></a></p>
+<!-- *[GEMS]: Gibb Energy Minimization Software -->
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+      <nav class="md-post__authors md-typeset">
+        
+          <span class="md-author">
+            <img src="https://avatars.githubusercontent.com/u/44091914" alt="G. Dan Miron">
+          </span>
+        
+      </nav>
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2026-11-03 00:00:00+00:00">November 3, 2026</time></li>
         
         
@@ -2067,7 +2131,7 @@
   </header>
   <div class="md-post__content md-typeset">
     <h2 id="gemsfits-v201-released"><a class="toclink" href="../../2026/08/14/gemsfits-v201-released/"><abbr title="GEMS input parameter optimization tool">GEMSFITS</abbr> v2.0.1 released</a></h2>
-<p>A new version of <abbr title="GEMS input parameter optimization tool">GEMSFITS</abbr> is released, v2.0.1 <a href="site/../../start/gemsfits/download"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download</a> </p>
+<p>A new version of <abbr title="GEMS input parameter optimization tool">GEMSFITS</abbr> is released, v2.0.1 <a href="../../../start/gemsfits/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download</a> </p>
 <p>This release brings prebuilt packages for Windows and Linux, and for the first time a native macOS build.</p>
 <!-- *[GEMS]: Gibb Energy Minimization Software -->
     
@@ -2106,7 +2170,7 @@
   </header>
   <div class="md-post__content md-typeset">
     <h2 id="gems-v3112-released"><a class="toclink" href="../../2026/03/16/gems-v3112-released/">GEMS v3.11.2 released</a></h2>
-<p>A new version of <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> is released, v3.11.2 <a href="site/../../start/gemselektor/download"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download</a> </p>
+<p>A new version of <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> is released, v3.11.2 <a href="../../../start/gemselektor/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download</a> </p>
 <p>This version should work natively on MacOS arm64 processors.  </p>
 <!-- *[GEMS]: Gibb Energy Minimization Software -->
     
@@ -2180,7 +2244,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.indexes", "navigation.tabs", "navigation.path", "navigation.tracking", "navigation.tabs.sticky", "navigation.top", "content.code.copy", "content.tooltips", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../../../js/verifycheckbox.js"></script>
       
