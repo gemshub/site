@@ -2009,6 +2009,63 @@
     <div class="md-post__meta md-meta">
       <ul class="md-meta__list">
         <li class="md-meta__item">
+          <time datetime="2026-12-04 00:00:00+00:00">December 4, 2026</time></li>
+        
+        
+          
+          <li class="md-meta__item">
+            
+              2 min read
+            
+          </li>
+        
+        
+      </ul>
+      
+    </div>
+  </header>
+  <div class="md-post__content md-typeset">
+    <h2 id="gems-v3140-gems3k-v53-xgems-v23-released"><a class="toclink" href="../../2026/12/04/gems-v3140-gems3k-v53-xgems-v23-released/">GEMS v3.14.0 <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5.3 <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.3 released</a></h2>
+<p>New versions of <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> (v3.14.0) and of <abbr title="standalone code for solving chemical equilibrium problems">GEM-Standalone</abbr> (<abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5.3.2, <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.3.1) are released.</p>
+<p><a href="../../../start/gemselektor/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download <abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr></a> &nbsp; <a href="../../../start/gemstandalone/download/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"></path></svg></span> download <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> and <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr></a></p>
+<p><strong>Faster warm calculations.</strong> Near the solution, the <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver takes the full step and uses a smaller system of equations.
+ A warm calculation (SIA) in a long loop needs about one third of the steps it needed before. The results stay the same.</p>
+<p><strong>Failure reports.</strong> A failed calculation gets a short report: the status, the reason and what to try.
+ The first failed calculation also writes its input files, so that you can run it again.</p>
+<p><strong>ThermoFun 2.</strong> <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> and <abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> work with ThermoFun 2.1.1 or a later 2.x version.
+ Results of projects with ThermoFun data can differ a little from results with ThermoFun 0.7.</p>
+<p><strong><abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr> v3.14.0</strong></p>
+<ul>
+<li>Better export to ThermoFun: log K tables of reactions, the water reference, gas symbols and the volumes of reaction-defined solids.</li>
+<li>Reaction-defined species: G and the volume change with pressure as in ThermoFun. The volume no longer jumps at 25 °C.</li>
+<li>The HKF g function uses its f term only up to 355 °C, as in SUPCRT92.</li>
+<li>A new switch in the <strong>Calc</strong> menu shows the warnings about the thermodynamic data (off by default).</li>
+</ul>
+<p><strong><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> v5.3.2</strong> has new expert settings for the <abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr> IPM solver (pa_IpmFullStep, pa_IpmKktCond) and a clearer mass-balance error message.
+ The <a href="https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md">options guide</a> explains the settings.</p>
+<p><strong><abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr> v2.3.1</strong> shows the failure report of a failed calculation as a Python warning. New functions: <code>engine.lastError()</code>, <code>engine.failureReport()</code> and <code>xgems.set_failure_report()</code>.
+ The <a href="https://xgems.readthedocs.io/en/latest/solver_guide.html">solver guide</a> has a new section about failure reports.</p>
+<p>Release notes: <a href="https://github.com/gemshub/GEMSGUI/releases/tag/v3.14.0"><abbr title="Interactive Package for Thermodynamic Modelling">GEM-Selektor</abbr></a>, <a href="https://github.com/gemshub/GEMS3K/releases/tag/v5.3.2"><abbr title="GEM-Standalone code for solving chemical equilibrium problems">GEMS3K</abbr></a>, <a href="https://github.com/gemshub/xgems/releases/tag/v2.3.1"><abbr title="Modern C++ and python interface to GEM-Standalone code">xGEMS</abbr></a></p>
+<!-- *[GEMS]: Gibb Energy Minimization Software -->
+    
+    
+  </div>
+</article>
+      
+        <article class="md-post md-post--excerpt">
+  <header class="md-post__header">
+    
+      <nav class="md-post__authors md-typeset">
+        
+          <span class="md-author">
+            <img src="https://avatars.githubusercontent.com/u/44091914" alt="G. Dan Miron">
+          </span>
+        
+      </nav>
+    
+    <div class="md-post__meta md-meta">
+      <ul class="md-meta__list">
+        <li class="md-meta__item">
           <time datetime="2026-11-29 00:00:00+00:00">November 29, 2026</time></li>
         
         
