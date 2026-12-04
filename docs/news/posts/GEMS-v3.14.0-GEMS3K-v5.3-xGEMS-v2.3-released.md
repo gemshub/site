@@ -26,9 +26,9 @@ description: >
  - A new switch in the **Calc** menu shows the warnings about the thermodynamic data (off by default).
 
  **GEMS3K v5.3.2** has new expert settings for the GEMS3K IPM solver (pa_IpmFullStep, pa_IpmKktCond) and a clearer mass-balance error message.
- The [options guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-OPTIONS-GUIDE.md) explains the settings.
+ The [advanced settings guide](https://github.com/gemshub/GEMS3K/blob/master/Docs/SOLVER-ADVANCED-SETTINGS.md) explains the settings.
 
  **xGEMS v2.3.1** shows the failure report of a failed calculation as a Python warning. New functions: `engine.lastError()`, `engine.failureReport()` and `xgems.set_failure_report()`.
- The [solver guide](https://xgems.readthedocs.io/en/latest/solver_guide.html) has a new section about failure reports.
+ The [advanced usage guide](https://xgems.readthedocs.io/en/latest/advanced_usage.html#failure-reports) has a new section about failure reports.
 
  Release notes: [GEM-Selektor](https://github.com/gemshub/GEMSGUI/releases/tag/v3.14.0), [GEMS3K](https://github.com/gemshub/GEMS3K/releases/tag/v5.3.2), [xGEMS](https://github.com/gemshub/xgems/releases/tag/v2.3.1)
