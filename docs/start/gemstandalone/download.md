@@ -371,7 +371,7 @@ Installing xGEMS via Conda
 
 !!! note "Python version"
 
-    xGEMS 2.2 needs Python 3.11 or later. An environment with Python 3.10 installs an older xGEMS.
+    xGEMS 2.2 and later need Python 3.11 or later. An environment with Python 3.10 installs an older xGEMS.
 
 
 To install xGEMS on Windows, MacOS, and Linux, use:
