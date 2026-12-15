@@ -13,7 +13,7 @@ pip install xgems
 
 The wheels have the Optima solver built in. They are for Windows (x86_64), macOS 14 or later (Apple silicon and Intel) and Linux (x86_64 and aarch64), with Python 3.10 to 3.15. On other systems, use the Conda instructions below or build from source.
 
-??? example "Expand to show the installation instructions"
+???+ example "Installation instructions"
 
     === "Windows"
 
