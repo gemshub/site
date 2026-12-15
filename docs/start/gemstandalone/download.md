@@ -15,6 +15,22 @@ The wheels have the Optima solver built in. They are for Windows (x86_64), macOS
 
 ???+ example "Installation instructions"
 
+    !!! tip "If you use PyPI (pip) instead of Conda"
+
+        Skip steps 1 to 3 below. Use Python 3.10 or later. In your working directory, create a virtual environment and install the packages:
+
+        ```bash
+        python -m venv xgems-env
+        ```
+
+        Activate it. On Windows, run `xgems-env\Scripts\activate`. On Linux and macOS, run `source xgems-env/bin/activate`. Then run:
+
+        ```bash
+        pip install xgems jupyterlab numpy scipy pandas matplotlib openpyxl
+        ```
+
+        To get the latest version later, run `pip install --upgrade xgems`. Then go to step 4, **Launch JupyterLab**, and use the kernel **Python 3** in step 5.
+
     === "Windows"
 
         This guide explains how to set up and use **xGEMS** from **JupyterLab** on Windows using a Conda environment.
