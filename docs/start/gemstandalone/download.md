@@ -5,6 +5,14 @@
 xGEMS is a modern C++/Python interface built on top of GEMS3K.
 The source code can be downloaded from the official [Git repository](https://github.com/gemshub/xgems). Follow the repository instructions to build it from source.
 
+xGEMS is also on [PyPI](https://pypi.org/project/xgems/). In a virtual environment, run:
+
+```bash
+pip install xgems
+```
+
+The wheels have the Optima solver built in. They are for Windows (x86_64), macOS 14 or later (Apple silicon and Intel) and Linux (x86_64 and aarch64), with Python 3.10 to 3.15. On other systems, use the Conda instructions below or build from source.
+
 ??? example "Expand to show the installation instructions"
 
     === "Windows"
