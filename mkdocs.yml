@@ -41,6 +41,7 @@ nav:
     - GeoML: community/geoml.md
     - CemGEMS: community/cemgems.md
     - ThermoEcos: community/thermoecos.md
+    - GEMS-Modelica: community/gems-modelica.md
   - Consortium: consortium.md
   - Citing & Licenses: citingterms.md
   - News:

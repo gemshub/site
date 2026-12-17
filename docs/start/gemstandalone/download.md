@@ -5,7 +5,31 @@
 xGEMS is a modern C++/Python interface built on top of GEMS3K.
 The source code can be downloaded from the official [Git repository](https://github.com/gemshub/xgems). Follow the repository instructions to build it from source.
 
-??? example "Expand to show the installation instructions"
+xGEMS is also on [PyPI](https://pypi.org/project/xgems/). In a virtual environment, run:
+
+```bash
+pip install xgems
+```
+
+The wheels have the Optima solver built in. They are for Windows (x86_64), macOS 14 or later (Apple silicon and Intel) and Linux (x86_64 and aarch64), with Python 3.10 to 3.15. On other systems, use the Conda instructions below or build from source.
+
+???+ example "Installation instructions"
+
+    !!! tip "If you use PyPI (pip) instead of Conda"
+
+        Skip steps 1 to 3 below. Use Python 3.10 or later. In your working directory, create a virtual environment and install the packages:
+
+        ```bash
+        python -m venv xgems-env
+        ```
+
+        Activate it. On Windows, run `xgems-env\Scripts\activate`. On Linux and macOS, run `source xgems-env/bin/activate`. Then run:
+
+        ```bash
+        pip install xgems jupyterlab numpy scipy pandas matplotlib openpyxl
+        ```
+
+        To get the latest version later, run `pip install --upgrade xgems`. Then go to step 4, **Launch JupyterLab**, and use the kernel **Python 3** in step 5.
 
     === "Windows"
 
